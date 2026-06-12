@@ -1,5 +1,5 @@
 /* ============================================================
-   Elara Vane — Folio 2026
+   Mason Wong — Folio 2026
    GSAP + ScrollTrigger + Lenis + Three.js
    ============================================================ */
 import * as THREE from "../vendor/three.module.min.js";

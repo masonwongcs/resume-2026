@@ -1,6 +1,6 @@
-# Elara Vane — Folio 2026
+# Mason Wong — Folio 2026
 
-A fictional UI/UX designer portfolio landing page. Dark editorial design with an
+A UI/UX engineer portfolio landing page. Dark editorial design with an
 acid-lime accent, set in Syne, Space Grotesk and Instrument Serif.
 
 ![Tech](https://img.shields.io/badge/stack-vanilla%20JS%20·%20GSAP%20·%20Three.js%20·%20Lenis-d4ff4f)
